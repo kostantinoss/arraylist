@@ -1,6 +1,7 @@
 # ArrayList
 
 This is a header-only C++ dynamic array implementation with automatic resizing.
+The purpose of this project was to familiarise myself with the C++ language and modern memory management using smart pointers. 
 
 ## Usage with FetchContent
 
